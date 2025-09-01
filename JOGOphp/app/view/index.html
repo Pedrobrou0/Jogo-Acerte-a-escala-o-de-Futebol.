@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jogo da Escalação - Real Madrid 2017</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🏆 Adivinhe a Escalação do Real Madrid 2017</h1>
+            <p>Final da Champions League vs Juventus</p>
+            <div class="contador">
+                <span id="acertos">0</span>/11 jogadores descobertos
+            </div>
+        </header>
+
+        <main>
+           
+            <div class="campo">
+              
+                <div class="linha atacantes">
+                    <div class="jogador" data-posicao="ata1">
+                        <div class="silhueta">
+                            <img src="https://cdn-icons-png.flaticon.com/512/219/219970.png" alt="Silhueta" class="img-silhueta">
+                            <img src="" alt="" class="img-jogador" style="display: none;">
+                        </div>
+                        <span class="posicao-label">ATA</span>
+                    </div>
+                    <div class="jogador" data-posicao="ata2">
+                        <div class="silhueta">
+                            <img src="https://cdn-icons-png.flaticon.com/512/219/219970.png" alt="Silhueta" class="img-silhueta">
+                            <img src="" alt="" class="img-jogador" style="display: none;">
+                        </div>
+                        <span class="posicao-label">ATA</span>
+                    </div>
+                </div>
+
+                
+                <div class="linha meias">
+                    <div class="jogador" data-posicao="meia">
+                        <div class="silhueta">
+                            <img src="https://cdn-icons-png.flaticon.com/512/219/219970.png" alt="Silhueta" class="img-silhueta">
+                            <img src="" alt="" class="img-jogador" style="display: none;">
+                        </div>
+                        <span class="posicao-label">MEI</span>
+                    </div>
+                </div>
+
+               
+                <div class="linha meio-campo">
+                    <div class="jogador" data-posicao="mc1">
+                        <div class="silhueta">
+                            <img src="https://cdn-icons-png.flaticon.com/512/219/219970.png" alt="Silhueta" class="img-silhueta">
+                            <img src="" alt="" class="img-jogador" style="display: none;">
+                        </div>
+                        <span class="posicao-label">MC</span>
+                    </div>
+                    <div class="jogador" data-posicao="vol">
+                        <div class="silhueta">
+                            <img src="https://cdn-icons-png.flaticon.com/512/219/219970.png" alt="Silhueta" class="img-silhueta">
+                            <img src="" alt="" class="img-jogador" style="display: none;">
+                        </div>
+                        <span class="posicao-label">VOL</span>
+                    </div>
+                    <div class="jogador" data-posicao="mc2">
+                        <div class="silhueta">
+                            <img src="https://cdn-icons-png.flaticon.com/512/219/219970.png" alt="Silhueta" class="img-silhueta">
+                            <img src="" alt="" class="img-jogador" style="display: none;">
+                        </div>
+                        <span class="posicao-label">MC</span>
+                    </div>
+                </div>
+
+               
+                <div class="linha defesa">
+                    <div class="jogador" data-posicao="le">
+                        <div class="silhueta">
+                            <img src="https://cdn-icons-png.flaticon.com/512/219/219970.png" alt="Silhueta" class="img-silhueta">
+                            <img src="" alt="" class="img-jogador" style="display: none;">
+                        </div>
+                        <span class="posicao-label">LE</span>
+                    </div>
+                    <div class="jogador" data-posicao="z1">
+                        <div class="silhueta">
+                            <img src="https://cdn-icons-png.flaticon.com/512/219/219970.png" alt="Silhueta" class="img-silhueta">
+                            <img src="" alt="" class="img-jogador" style="display: none;">
+                        </div>
+                        <span class="posicao-label">ZAG</span>
+                    </div>
+                    <div class="jogador" data-posicao="z2">
+                        <div class="silhueta">
+                            <img src="https://cdn-icons-png.flaticon.com/512/219/219970.png" alt="Silhueta" class="img-silhueta">
+                            <img src="" alt="" class="img-jogador" style="display: none;">
+                        </div>
+                        <span class="posicao-label">ZAG</span>
+                    </div>
+                    <div class="jogador" data-posicao="ld">
+                        <div class="silhueta">
+                            <img src="https://cdn-icons-png.flaticon.com/512/219/219970.png" alt="Silhueta" class="img-silhueta">
+                            <img src="" alt="" class="img-jogador" style="display: none;">
+                        </div>
+                        <span class="posicao-label">LD</span>
+                    </div>
+                </div>
+
+                
+                <div class="linha goleiro">
+                    <div class="jogador" data-posicao="goleiro">
+                        <div class="silhueta">
+                            <img src="https://cdn-icons-png.flaticon.com/512/219/219970.png" alt="Silhueta" class="img-silhueta">
+                            <img src="" alt="" class="img-jogador" style="display: none;">
+                        </div>
+                        <span class="posicao-label">GOL</span>
+                    </div>
+                </div>
+            </div>
+
+    
+            <div class="formulario">
+                <form id="form-jogador">
+                    <input 
+                        type="text" 
+                        id="input-nome" 
+                        placeholder="Digite o nome do jogador..."
+                        autocomplete="off"
+                    >
+                    <button type="submit">Tentar</button>
+                </form>
+                
+                <div id="mensagem"></div>
+                
+                <div class="dicas">
+                    <h3>💡 Dicas:</h3>
+                    <ul>
+                        <li>Você pode digitar o nome completo ou apenas o sobrenome</li>
+                        <li>Ex: "Cristiano", "Ronaldo", "Cristiano Ronaldo" - todos funcionam</li>
+                        <li>O jogo não diferencia maiúsculas e minúsculas</li>
+                    </ul>
+                </div>
+            </div>
+        </main>
+
+      
+        <div id="modal-vitoria" class="modal" style="display: none;">
+            <div class="modal-content">
+                <h2>🎉 Parabéns!</h2>
+                <p>Você descobriu toda a escalação do Real Madrid campeão da Champions League 2017!</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
